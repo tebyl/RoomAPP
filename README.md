@@ -1,19 +1,19 @@
-# 🏠 RoomAPP
+# 🌐 RoomAPP
 
-Aplicación Android enfocada en la gestión eficiente de datos locales utilizando **Room (SQLite ORM)** bajo una arquitectura moderna, escalable y offline-first.
+Aplicación web enfocada en la gestión y visualización de datos de forma simple, rápida y escalable.
 
 ---
 
 ## 🚀 Descripción
 
-**RoomAPP** es un proyecto diseñado para demostrar cómo estructurar una aplicación Android robusta utilizando:
+**RoomAPP** es una aplicación web diseñada para manejar información estructurada mediante una interfaz intuitiva, permitiendo crear, visualizar y gestionar datos de forma eficiente.
 
-- Persistencia local con Room
-- Arquitectura limpia (Clean Architecture)
-- Separación por capas (data, domain, ui)
-- Manejo eficiente del estado
+El proyecto está pensado como una base flexible para desarrollar soluciones web modernas con foco en:
 
-El objetivo es servir como **base reutilizable** para apps que requieren almacenamiento local confiable, rápido y mantenible.
+- Simplicidad
+- Escalabilidad
+- Organización de datos
+- Experiencia de usuario limpia
 
 ---
 
@@ -21,46 +21,41 @@ El objetivo es servir como **base reutilizable** para apps que requieren almacen
 
 
 📦 RoomAPP
-┣ 📂 data
-┃ ┣ 📂 local (Room DB, DAO, Entities)
-┃ ┣ 📂 repository (implementaciones)
+┣ 📂 frontend
+┃ ┣ componentes UI
+┃ ┣ vistas / páginas
+┃ ┗ manejo de estado
 ┃
-┣ 📂 domain
-┃ ┣ 📂 model
-┃ ┣ 📂 repository (interfaces)
-┃ ┣ 📂 usecase
-┃
-┣ 📂 ui
-┃ ┣ 📂 screens
-┃ ┣ 📂 components
-┃ ┣ 📂 viewmodel
+┣ 📂 backend (si aplica)
+┃ ┣ API / servicios
+┃ ┗ lógica de negocio
 ┃
 ┗ 📂 core
-┣ utilidades comunes
-┣ constantes
+┣ utilidades
+┣ helpers
+┗ configuración
 
 
 ---
 
 ## ⚙️ Tecnologías
 
-- Kotlin
-- Room (SQLite)
-- MVVM
-- Flow / LiveData
-- Clean Architecture
-- Jetpack Compose *(si aplica)*
-- Coroutines
+> Ajusta según tu repo real
+
+- HTML / CSS / JavaScript
+- Framework (React / Vue / Vanilla JS)
+- Backend (Node.js / Express / Firebase / etc.)
+- Base de datos (LocalStorage / API / DB externa)
 
 ---
 
 ## 📦 Funcionalidades principales
 
-- CRUD completo con Room
-- Persistencia offline-first
-- Observación reactiva de datos
-- Separación clara de responsabilidades
-- Escalable para múltiples entidades
+- Gestión de datos (crear, editar, eliminar)
+- Visualización organizada
+- Interfaz amigable
+- Persistencia de información
+- Estructura escalable
 
 ---
 
@@ -68,49 +63,42 @@ El objetivo es servir como **base reutilizable** para apps que requieren almacen
 
 ```bash
 git clone https://github.com/tebyl/RoomAPP.git
+cd RoomAPP
+Ejecutar proyecto
+npm install
+npm run dev
 
-Abrir en Android Studio y ejecutar:
+o si es estático:
 
-./gradlew assembleDebug
-📊 Ejemplo de flujo
-UI → ViewModel → UseCase → Repository → Room DAO → Database
+abrir index.html
+📊 Flujo de la app
+Usuario → UI → Lógica → Datos → Renderizado
 🔒 Principios clave
-Single Source of Truth → Room
-Offline-first
-Inmutabilidad en estados UI
-Separación estricta de capas
-Testabilidad
-🧪 Testing (opcional)
-Unit tests para UseCases
-DAO tests con Room in-memory
-ViewModel tests
+Simplicidad primero
+Separación de responsabilidades
+Código reutilizable
+Escalabilidad progresiva
 🧭 Roadmap
-🟢 Fase 1 – Base sólida
- Configuración Room
- DAO + Entities
- Repository pattern
- ViewModel básico
-🟡 Fase 2 – Mejora arquitectura
- Implementar UseCases
- Manejo de estados UI (sealed classes)
- Inyección de dependencias (Hilt/Koin)
-🔵 Fase 3 – UI avanzada
- Migración completa a Compose
- Animaciones y estados visuales
- Componentización UI
-🟣 Fase 4 – Escalabilidad
- Múltiples tablas relacionadas
- Relaciones @Relation
- Migraciones de base de datos
-🔴 Fase 5 – Producción
- Logging estructurado
- Manejo de errores centralizado
- Optimización performance (queries, índices)
-📌 Buenas prácticas implementadas
-DAO desacoplado de UI
-Repository como intermediario
-Uso de coroutines para operaciones async
-Observables reactivos (Flow)
+🟢 Fase 1 – Base
+ Estructura inicial
+ UI básica
+ CRUD funcional
+🟡 Fase 2 – Mejora UX
+ Mejoras visuales
+ Validaciones
+ Feedback al usuario
+🔵 Fase 3 – Escalabilidad
+ Integración con API
+ Manejo de estado avanzado
+ Autenticación (opcional)
+🔴 Fase 4 – Producción
+ Deploy (Vercel / Netlify)
+ Optimización rendimiento
+ Seguridad básica
+📌 Buenas prácticas
+Componentización UI
+Código modular
+Separación lógica / presentación
 🧑‍💻 Autor
 
 Esteban Rojas
@@ -121,4 +109,16 @@ MIT License
 
 ⭐ Contribuciones
 
-Pull requests y mejoras son bienvenidas.
+Las contribuciones son bienvenidas.
+
+
+---
+
+Si quieres hacerlo **nivel pro (tipo GitHub top)** puedo:
+
+- 🔍 Revisar tu repo real y hacerlo 100% preciso  
+- 🎨 Agregar badges (build, deploy, version)  
+- 🧩 Documentar endpoints / componentes  
+- 🚀 Dejarlo listo para portafolio o CV  
+
+Pásame el contenido del repo (o estructura) y lo dejamos brutal.
